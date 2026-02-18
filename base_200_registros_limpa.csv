@@ -1,0 +1,201 @@
+id,produto,categoria,preco,quantidade,data,total
+1,Suco Laranja,Bebidas,7.418784530386739,15.0,2024-01-05,111.28176795580107
+2,Suco Laranja,Bebidas,7.0,6.0,2024-01-19,42.0
+3,Leite Integral,Laticínios,7.418784530386739,0.0,2024-01-08,0.0
+4,Arroz Tipo 1,Mercearia,22.0,46.0,2024-01-21,1012.0
+5,Arroz Tipo 1,Mercearia,22.0,18.0,2024-01-26,396.0
+6,Coca-Cola,Bebidas,5.5,28.0,2024-01-11,154.0
+7,Água Mineral,Bebidas,3.0,22.0,2024-01-04,66.0
+8,Suco Laranja,Bebidas,7.0,23.0,2024-01-20,161.0
+9,Água Mineral,Bebidas,3.0,35.0,2024-01-04,105.0
+10,Leite Integral,Laticínios,7.418784530386739,41.0,2024-01-20,304.1701657458563
+11,Queijo Minas,Laticínios,12.5,3.0,2024-01-22,37.5
+12,Bolacha,Mercearia,4.0,15.0,2024-01-28,60.0
+13,Suco Laranja,Bebidas,7.0,24.0,2024-01-06,168.0
+14,Queijo Minas,Laticínios,12.5,45.0,2024-01-30,562.5
+15,Suco Laranja,Bebidas,7.0,47.0,2024-01-08,329.0
+16,Pão Francês,Padaria,0.5,41.0,2024-01-23,20.5
+17,Arroz Tipo 1,Mercearia,22.0,50.0,2024-01-25,1100.0
+18,Coca-Cola,Bebidas,5.5,0.0,2024-01-11,0.0
+19,Leite Integral,Laticínios,4.8,37.0,2024-01-29,177.6
+20,Queijo Minas,Laticínios,12.5,42.0,2024-01-15,525.0
+21,Pão Francês,Padaria,0.5,36.0,2024-01-18,18.0
+22,Água Mineral,Bebidas,3.0,38.0,2024-01-13,114.0
+23,Queijo Minas,Laticínios,12.5,33.0,2024-01-16,412.5
+24,Suco Laranja,Bebidas,7.0,10.0,2024-01-21,70.0
+25,Pão Francês,Padaria,0.5,5.0,2024-01-13,2.5
+26,Leite Integral,Laticínios,4.8,17.0,2024-01-18,81.6
+27,Coca-Cola,Bebidas,5.5,35.0,2024-01-25,192.5
+28,Água Mineral,Bebidas,3.0,19.0,2024-01-14,57.0
+29,Pão Francês,Padaria,0.5,47.0,2024-01-09,23.5
+30,Arroz Tipo 1,Mercearia,22.0,7.0,2024-01-28,154.0
+31,Água Mineral,Bebidas,3.0,13.0,2024-01-05,39.0
+32,Queijo Minas,Laticínios,12.5,50.0,2024-01-30,625.0
+33,Arroz Tipo 1,Mercearia,22.0,32.0,2024-01-01,704.0
+34,Suco Laranja,Bebidas,7.0,20.0,2024-01-08,140.0
+35,Coca-Cola,Bebidas,5.5,6.0,2024-01-03,33.0
+36,Café Torrado,Mercearia,9.9,35.0,2024-01-25,346.5
+37,Pão Francês,Padaria,0.5,36.0,2024-01-06,18.0
+38,Água Mineral,Bebidas,3.0,14.0,2024-01-30,42.0
+39,Arroz Tipo 1,Mercearia,22.0,46.0,2024-01-10,1012.0
+40,Leite Integral,Laticínios,4.8,29.0,2024-01-29,139.2
+41,Arroz Tipo 1,Mercearia,22.0,5.0,2024-01-11,110.0
+42,Coca-Cola,Bebidas,5.5,15.0,2024-01-01,82.5
+43,Suco Laranja,Bebidas,7.0,0.0,2024-01-03,0.0
+44,Coca-Cola,Bebidas,5.5,0.0,2024-01-08,0.0
+45,Água Mineral,Bebidas,3.0,9.0,2024-01-24,27.0
+46,Feijão Carioca,Mercearia,8.0,31.0,2024-01-26,248.0
+47,Leite Integral,Laticínios,4.8,0.0,2024-01-14,0.0
+48,Queijo Minas,Laticínios,12.5,47.0,2024-01-02,587.5
+49,Suco Laranja,Bebidas,7.418784530386739,7.0,2024-01-08,51.93149171270717
+50,Bolacha,Mercearia,4.0,28.0,2024-01-06,112.0
+51,Água Mineral,Bebidas,3.0,5.0,2024-01-15,15.0
+52,Arroz Tipo 1,Mercearia,7.418784530386739,35.0,2024-01-27,259.65745856353584
+53,Coca-Cola,Bebidas,5.5,16.0,2024-01-06,88.0
+54,Leite Integral,Laticínios,4.8,26.0,2024-01-29,124.8
+55,Coca-Cola,Bebidas,5.5,0.0,2024-01-13,0.0
+56,Água Mineral,Bebidas,3.0,19.0,2024-01-14,57.0
+57,Arroz Tipo 1,Mercearia,22.0,13.0,2024-01-10,286.0
+58,Bolacha,Mercearia,4.0,35.0,2024-01-02,140.0
+59,Queijo Minas,Laticínios,7.418784530386739,33.0,2024-01-30,244.81988950276238
+60,Arroz Tipo 1,Mercearia,22.0,6.0,2024-01-28,132.0
+61,Pão Francês,Padaria,7.418784530386739,0.0,2024-01-28,0.0
+62,Bolacha,Mercearia,4.0,37.0,2024-01-08,148.0
+63,Feijão Carioca,Mercearia,8.0,27.0,2024-01-22,216.0
+64,Feijão Carioca,Mercearia,8.0,17.0,2024-01-07,136.0
+65,Queijo Minas,Laticínios,12.5,43.0,2024-01-21,537.5
+66,Água Mineral,Bebidas,3.0,5.0,2024-01-01,15.0
+67,Café Torrado,Mercearia,9.9,7.0,2024-01-03,69.3
+68,Arroz Tipo 1,Mercearia,22.0,23.0,2024-01-29,506.0
+69,Suco Laranja,Bebidas,7.0,11.0,2024-01-15,77.0
+70,Arroz Tipo 1,Mercearia,22.0,42.0,2024-01-17,924.0
+71,Coca-Cola,Bebidas,5.5,43.0,2024-01-04,236.5
+72,Pão Francês,Padaria,0.5,48.0,2024-01-18,24.0
+73,Pão Francês,Padaria,0.5,46.0,2024-01-11,23.0
+74,Bolacha,Mercearia,4.0,33.0,2024-01-16,132.0
+75,Água Mineral,Bebidas,3.0,6.0,2024-01-21,18.0
+76,Leite Integral,Laticínios,4.8,0.0,2024-01-11,0.0
+77,Pão Francês,Padaria,0.5,48.0,2024-01-15,24.0
+78,Arroz Tipo 1,Mercearia,22.0,8.0,2024-01-03,176.0
+79,Pão Francês,Padaria,0.5,38.0,2024-01-18,19.0
+80,Pão Francês,Padaria,0.5,0.0,2024-01-12,0.0
+81,Coca-Cola,Bebidas,5.5,16.0,2024-01-22,88.0
+82,Suco Laranja,Bebidas,7.0,27.0,2024-01-20,189.0
+83,Pão Francês,Padaria,0.5,11.0,2024-01-26,5.5
+84,Pão Francês,Padaria,0.5,0.0,2024-01-24,0.0
+85,Queijo Minas,Laticínios,12.5,43.0,2024-01-28,537.5
+86,Bolacha,Mercearia,4.0,7.0,2024-01-13,28.0
+87,Coca-Cola,Bebidas,5.5,30.0,2024-01-12,165.0
+88,Água Mineral,Bebidas,3.0,15.0,2024-01-01,45.0
+89,Bolacha,Mercearia,4.0,5.0,2024-01-31,20.0
+90,Água Mineral,Bebidas,3.0,44.0,2024-01-27,132.0
+91,Arroz Tipo 1,Mercearia,22.0,0.0,2024-01-29,0.0
+92,Água Mineral,Bebidas,3.0,17.0,2024-01-02,51.0
+93,Suco Laranja,Bebidas,7.0,21.0,2024-01-14,147.0
+94,Feijão Carioca,Mercearia,8.0,37.0,2024-01-07,296.0
+95,Água Mineral,Bebidas,7.418784530386739,34.0,2024-01-30,252.23867403314912
+96,Arroz Tipo 1,Mercearia,22.0,48.0,2024-01-22,1056.0
+97,Bolacha,Mercearia,4.0,0.0,2024-01-22,0.0
+98,Queijo Minas,Laticínios,12.5,8.0,2024-01-24,100.0
+99,Água Mineral,Bebidas,3.0,21.0,2024-01-13,63.0
+100,Água Mineral,Bebidas,3.0,43.0,2024-01-31,129.0
+101,Leite Integral,Laticínios,4.8,40.0,2024-01-19,192.0
+102,Água Mineral,Bebidas,3.0,20.0,2024-01-10,60.0
+103,Bolacha,Mercearia,4.0,42.0,2024-01-11,168.0
+104,Café Torrado,Mercearia,9.9,33.0,2024-01-16,326.7
+105,Pão Francês,Padaria,0.5,43.0,2024-01-21,21.5
+106,Feijão Carioca,Mercearia,8.0,49.0,2024-01-08,392.0
+107,Água Mineral,Bebidas,3.0,2.0,2024-01-02,6.0
+108,Bolacha,Mercearia,4.0,50.0,2024-01-03,200.0
+109,Café Torrado,Mercearia,9.9,13.0,2024-01-23,128.70000000000002
+110,Leite Integral,Laticínios,4.8,42.0,2024-01-23,201.6
+111,Coca-Cola,Bebidas,5.5,7.0,2024-01-25,38.5
+112,Leite Integral,Laticínios,4.8,45.0,2024-01-17,216.0
+113,Café Torrado,Mercearia,7.418784530386739,8.0,2024-01-15,59.35027624309391
+114,Pão Francês,Padaria,0.5,36.0,2024-01-20,18.0
+115,Queijo Minas,Laticínios,12.5,40.0,2024-01-27,500.0
+116,Arroz Tipo 1,Mercearia,22.0,29.0,2024-01-29,638.0
+117,Pão Francês,Padaria,0.5,17.0,2024-01-25,8.5
+118,Bolacha,Mercearia,4.0,50.0,2024-01-17,200.0
+119,Café Torrado,Mercearia,9.9,5.0,2024-01-23,49.5
+120,Água Mineral,Bebidas,3.0,35.0,2024-01-03,105.0
+121,Pão Francês,Padaria,0.5,10.0,2024-01-23,5.0
+122,Bolacha,Mercearia,7.418784530386739,35.0,2024-01-15,259.65745856353584
+123,Leite Integral,Laticínios,7.418784530386739,25.0,2024-01-29,185.46961325966848
+124,Feijão Carioca,Mercearia,8.0,0.0,2024-01-29,0.0
+125,Feijão Carioca,Mercearia,8.0,0.0,2024-01-12,0.0
+126,Água Mineral,Bebidas,3.0,27.0,2024-01-18,81.0
+127,Arroz Tipo 1,Mercearia,22.0,32.0,2024-01-08,704.0
+128,Água Mineral,Bebidas,3.0,0.0,2024-01-11,0.0
+129,Leite Integral,Laticínios,4.8,9.0,2024-01-20,43.199999999999996
+130,Arroz Tipo 1,Mercearia,7.418784530386739,37.0,2024-01-22,274.49502762430933
+131,Coca-Cola,Bebidas,7.418784530386739,30.0,2024-01-06,222.56353591160214
+132,Coca-Cola,Bebidas,5.5,30.0,2024-01-11,165.0
+133,Queijo Minas,Laticínios,12.5,49.0,2024-01-31,612.5
+134,Leite Integral,Laticínios,4.8,0.0,2024-01-01,0.0
+135,Arroz Tipo 1,Mercearia,7.418784530386739,15.0,2024-01-21,111.28176795580107
+136,Suco Laranja,Bebidas,7.0,49.0,2024-01-01,343.0
+137,Bolacha,Mercearia,4.0,0.0,2024-01-05,0.0
+138,Bolacha,Mercearia,4.0,37.0,2024-01-31,148.0
+139,Bolacha,Mercearia,4.0,24.0,2024-01-06,96.0
+140,Feijão Carioca,Mercearia,8.0,8.0,2024-01-25,64.0
+141,Pão Francês,Padaria,0.5,2.0,2024-01-30,1.0
+142,Água Mineral,Bebidas,3.0,25.0,2024-01-13,75.0
+143,Bolacha,Mercearia,7.418784530386739,41.0,2024-01-08,304.1701657458563
+144,Suco Laranja,Bebidas,7.0,44.0,2024-01-20,308.0
+145,Suco Laranja,Bebidas,7.0,3.0,2024-01-12,21.0
+146,Arroz Tipo 1,Mercearia,22.0,33.0,2024-01-21,726.0
+147,Queijo Minas,Laticínios,7.418784530386739,32.0,2024-01-04,237.40110497237563
+148,Leite Integral,Laticínios,4.8,30.0,2024-01-23,144.0
+149,Pão Francês,Padaria,0.5,42.0,2024-01-09,21.0
+150,Feijão Carioca,Mercearia,8.0,31.0,2024-01-15,248.0
+151,Leite Integral,Laticínios,4.8,21.0,2024-01-28,100.8
+152,Bolacha,Mercearia,4.0,0.0,2024-01-29,0.0
+153,Café Torrado,Mercearia,9.9,40.0,2024-01-22,396.0
+154,Leite Integral,Laticínios,4.8,21.0,2024-01-06,100.8
+155,Café Torrado,Mercearia,9.9,22.0,2024-01-09,217.8
+156,Feijão Carioca,Mercearia,8.0,1.0,2024-01-17,8.0
+157,Bolacha,Mercearia,7.418784530386739,32.0,2024-01-18,237.40110497237563
+158,Bolacha,Mercearia,4.0,32.0,2024-01-15,128.0
+159,Coca-Cola,Bebidas,7.418784530386739,45.0,2024-01-08,333.84530386740323
+160,Água Mineral,Bebidas,3.0,36.0,2024-01-17,108.0
+161,Queijo Minas,Laticínios,12.5,22.0,2024-01-12,275.0
+162,Café Torrado,Mercearia,9.9,8.0,2024-01-24,79.2
+163,Bolacha,Mercearia,4.0,49.0,2024-01-23,196.0
+164,Pão Francês,Padaria,0.5,18.0,2024-01-24,9.0
+165,Feijão Carioca,Mercearia,8.0,19.0,2024-01-04,152.0
+166,Bolacha,Mercearia,4.0,20.0,2024-01-01,80.0
+167,Arroz Tipo 1,Mercearia,22.0,0.0,2024-01-02,0.0
+168,Arroz Tipo 1,Mercearia,22.0,41.0,2024-01-28,902.0
+169,Café Torrado,Mercearia,9.9,0.0,2024-01-10,0.0
+170,Café Torrado,Mercearia,9.9,4.0,2024-01-09,39.6
+171,Café Torrado,Mercearia,9.9,0.0,2024-01-16,0.0
+172,Suco Laranja,Bebidas,7.0,10.0,2024-01-05,70.0
+173,Feijão Carioca,Mercearia,8.0,0.0,2024-01-08,0.0
+174,Suco Laranja,Bebidas,7.0,39.0,2024-01-26,273.0
+175,Feijão Carioca,Mercearia,8.0,29.0,2024-01-30,232.0
+176,Café Torrado,Mercearia,9.9,28.0,2024-01-10,277.2
+177,Feijão Carioca,Mercearia,8.0,48.0,2024-01-04,384.0
+178,Bolacha,Mercearia,4.0,6.0,2024-01-06,24.0
+179,Bolacha,Mercearia,4.0,0.0,2024-01-01,0.0
+180,Leite Integral,Laticínios,4.8,19.0,2024-01-02,91.2
+181,Bolacha,Mercearia,4.0,30.0,2024-01-03,120.0
+182,Bolacha,Mercearia,4.0,41.0,2024-01-19,164.0
+183,Bolacha,Mercearia,4.0,42.0,2024-01-05,168.0
+184,Água Mineral,Bebidas,3.0,0.0,2024-01-06,0.0
+185,Água Mineral,Bebidas,3.0,19.0,2024-01-15,57.0
+186,Suco Laranja,Bebidas,7.0,26.0,2024-01-31,182.0
+187,Água Mineral,Bebidas,3.0,6.0,2024-01-20,18.0
+188,Coca-Cola,Bebidas,5.5,39.0,2024-01-09,214.5
+189,Coca-Cola,Bebidas,7.418784530386739,37.0,2024-01-19,274.49502762430933
+190,Coca-Cola,Bebidas,5.5,18.0,2024-01-19,99.0
+191,Coca-Cola,Bebidas,5.5,34.0,2024-01-21,187.0
+192,Café Torrado,Mercearia,9.9,38.0,2024-01-14,376.2
+193,Café Torrado,Mercearia,9.9,27.0,2024-01-11,267.3
+194,Queijo Minas,Laticínios,12.5,22.0,2024-01-14,275.0
+195,Café Torrado,Mercearia,9.9,49.0,2024-01-18,485.1
+196,Coca-Cola,Bebidas,5.5,21.0,2024-01-04,115.5
+197,Leite Integral,Laticínios,4.8,1.0,2024-01-22,4.8
+198,Arroz Tipo 1,Mercearia,22.0,0.0,2024-01-17,0.0
+199,Queijo Minas,Laticínios,12.5,29.0,2024-01-25,362.5
+200,Coca-Cola,Bebidas,5.5,19.0,2024-01-15,104.5
